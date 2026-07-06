@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Chat Bot</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header role="banner">
+    <h1>AI Chat Bot</h1>
+  </header>
+  <main role="main">
+    <!-- Chat conversation log -->
+    <div id="chat-container" role="log" aria-live="polite" aria-label="Chat Conversation"></div>
+
+    <!-- Typing indicator -->
+    <div id="typing-indicator" class="typing-indicator hidden" aria-live="polite">
+      Bot is typing<span class="dot dot1"></span><span class="dot dot2"></span><span class="dot dot3"></span>
+    </div>
+
+    <!-- Message input form -->
+    <form id="chat-form" aria-label="Send a message">
+      <label for="user-input" class="visually-hidden">Type your message</label>
+      <input type="text" id="user-input" name="message" placeholder="Type your message..." aria-required="true" autocomplete="off">
+      <button type="submit" id="send-button" aria-label="Send message">Send</button>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
